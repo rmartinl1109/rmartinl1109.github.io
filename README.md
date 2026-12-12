@@ -14,6 +14,7 @@ Repositorio y servidor de despliegue para instaladores, actualizaciones de aplic
 
 | Recurso | Enlace de Descarga | Instrucciones de Instalación |
 | :--- | :--- | :--- |
+| **Instalación Guiada (con PostgreSQL desatendido)** | [GUIA_INSTALACION.html](https://rmartinl1109.github.io/GCS-Digicen/geoCat-pc/instalacion/GUIA_INSTALACION.html) | Guía rápida de instalación paso a paso de geoCat y PostgreSQL desatendido en Windows 10/11 (`C:\`). |
 | **Instalación Inicial (Limpio)** | [geoCat_Vacio.zip](https://rmartinl1109.github.io/GCS-Digicen/geoCat-pc/geoCat_Vacio.zip) | Crea la estructura base completa. Al descomprimirse en el disco `C:\`, genera automáticamente la carpeta `C:\geoCat`. |
 | **Actualización** | [geoCat_Act.zip](https://rmartinl1109.github.io/GCS-Digicen/geoCat-pc/geoCat_Act.zip) | Actualización del sistema. Debe descomprimirse directamente dentro de la carpeta `C:\geoCat`. |
 
